@@ -28,7 +28,7 @@ For compile this package, is needed:
    `$ tar -xvzf gecode-3.7.3.tar.gz -C /tmp` <br>
    `$ cd /tmp/gecode-3.7.3` <br>
    - Compile Source Code <br>
-   `$ CXXFLAGS=-DGECODE_HAS_VAR_DISPOSE CFLAGS=-DGECODE_HAS_VAR_DISPOSE ./configure --with-vis="~/programming/cpfloat-gecode/cpfloat.vis" --with-architectures= --disable-examples --prefix=/usr/local` <br>
+   `$ CXXFLAGS=-DGECODE_HAS_VAR_DISPOSE CFLAGS=-DGECODE_HAS_VAR_DISPOSE ./configure --with-vis="~/programming/cpfloat-gecode/cpfloat/cpfloat.vis" --with-architectures= --disable-examples --prefix=/usr/local` <br>
    - Install Gecode (Included CPFloat-Gecode) <br>
    `$ sudo make install` <br>
 

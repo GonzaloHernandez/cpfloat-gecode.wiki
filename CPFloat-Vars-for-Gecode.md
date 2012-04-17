@@ -1,3 +1,4 @@
+![Gecode.org](http://www.gecode.org/images/gecode-logo-60.png)
 Constraint Programming with Float Vars over Gecode Toolkit. [www.gecode.org](http://www.gecode.org)
 
 ### Welcome to the CPFloat-Gecode
